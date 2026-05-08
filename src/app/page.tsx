@@ -1,4 +1,4 @@
-import { createClient } from '@/utils/supabase/server'
+import { createClient } from '@/lib/server'
 import { redirect } from 'next/navigation'
 import CreatePost from '@/components/CreatePost'
 import PostCard from '@/components/PostCard'
